@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.harbourspace.unsplash.app-mergeDebugResources-38:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "/home/star-trailblazer/.gradle/caches/9.5.0/transforms/f596c221df3f9b407775ebbffd265329/transformed/material3/res/values-v30/values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}
